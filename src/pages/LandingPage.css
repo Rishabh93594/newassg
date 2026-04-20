@@ -1,0 +1,75 @@
+.landing-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px 20px;
+  background-color: var(--white);
+  height: 100%;
+}
+
+.landing-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.brand-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.logo-pattern {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+}
+
+.logo-pattern svg {
+  width: 100%;
+  height: 100%;
+}
+
+.brand-section h1 {
+  font-size: 2rem;
+  color: var(--text-primary);
+}
+
+.brand-section p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.btn-secondary {
+  background-color: var(--primary-light);
+  color: var(--text-primary);
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
